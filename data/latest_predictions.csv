@@ -1,66 +1,74 @@
 League,Date,TIME,HomeTeam,AwayTeam,Predict_winner,prediction_confidence
-Japao,04/12/2026,06:30,FC Tokyo,Kawasaki Frontale,Home,0.6954230158730162
-Turquia - Liga 1,04/12/2026,14:00,Galatasaray,Rizespor,Home,0.8084523809523811
-Austria,04/12/2026,15:30,Altach,Salzburg,Away,0.6133333333333333
-Polonia,04/12/2026,16:30,Zaglebie,Wisla,Home,0.7116484126984126
-França - Primeira divisão,04/12/2026,16:45,Toulouse,Paris SG,Away,0.72
-Espanha - La Liga,04/12/2026,17:00,Alaves,Espanol,Home,0.7693674603174603
-Portugal - Liga 1,04/12/2026,17:15,Sp Lisbon,Maritimo,Home,0.887420634920635
-Japao,05/12/2026,02:00,Urawa Reds,Nagoya Grampus,Home,0.6967992063492067
-Turquia - Liga 1,05/12/2026,07:30,Konyaspor,Gaziantep,Home,0.7693944444444443
-Inglaterra - Premiere League,05/12/2026,09:30,Chelsea,Liverpool,Home,0.6961206349206346
-Alemanha - Bundesliga 1,05/12/2026,11:30,RB Leipzig,Mainz,Home,0.7433769841269842
-Alemanha - Bundesliga 1,05/12/2026,11:30,Leverkusen,M'gladbach,Home,0.7867357142857142
-Alemanha - Bundesliga 1,05/12/2026,11:30,Freiburg,Hoffenheim,Home,0.7250722222222226
-Escócia - Premiere League,05/12/2026,12:00,Celtic,St Johnstone,Home,0.7823611111111115
-Inglaterra - Premiere League,05/12/2026,12:00,Leeds,Ipswich,Away,0.69
-Noruega,05/12/2026,12:00,Aalesund,Bodo/Glimt,Away,0.8033333333333333
-Espanha - La Liga,05/12/2026,12:15,Vallecano,Levante,Home,0.7251468253968253
-Holanda,05/12/2026,12:30,Willem II,Feyenoord,Away,0.66
-Portugal - Liga 1,05/12/2026,12:30,Nacional,Benfica,Away,0.69
-Austria,05/12/2026,13:00,Hartberg,Grazer AK,Home,0.5914071428571431
-Dinamarca,05/12/2026,13:00,Aarhus,Randers FC,Home,0.8243412698412701
-Turquia - Liga 1,05/12/2026,13:00,Buyuksehyr,Fenerbahce,Home,0.7173031746031745
-França - Primeira divisão,05/12/2026,13:15,Lille,Auxerre,Home,0.6773626984126985
-Itália - Serie A,05/12/2026,14:00,Frosinone,Inter,Away,0.5666666666666667
-Espanha - La Liga,05/12/2026,14:30,Villarreal,Sociedad,Home,0.8796714285714285
-Alemanha - Bundesliga 1,05/12/2026,14:30,Ein Frankfurt,Werder Bremen,Home,0.7050555555555558
-Romenia,05/12/2026,15:00,CFR Cluj,FC Rapid Bucuresti,Home,0.7493476190476195
-Suíça,05/12/2026,16:30,Zurich,Lugano,Away,0.66
-Itália - Serie A,05/12/2026,16:45,Napoli,Lecce,Home,0.8236126984126982
-França - Primeira divisão,05/12/2026,16:45,Monaco,Angers,Home,0.8318626984126986
-França - Primeira divisão,05/12/2026,16:45,Lens,Le Havre,Home,0.8422444444444441
-Inglaterra - Premiere League,05/12/2026,17:00,Brentford,Man City,Away,0.7333333333333333
-Espanha - La Liga,05/12/2026,17:00,Barcelona,Celta,Home,0.8595087301587304
-Portugal - Liga 1,05/12/2026,17:30,Sp Braga,Arouca,Home,0.7832873015873016
-Japao,06/12/2026,02:00,Sanfrecce Hiroshima,Vissel Kobe,Home,0.762597619047619
-Japao,06/12/2026,03:00,Gamba Osaka,Yokohama F. Marinos,Away,0.7733333333333333
-Japao,06/12/2026,04:00,Kashiwa Reysol,Avispa Fukuoka,Home,0.7827063492063492
-Japao,06/12/2026,04:00,Machida,Okayama,Home,0.823076984126984
-Romenia,06/12/2026,09:30,UTA Arad,FC Voluntari,Home,0.6908976190476187
-Espanha - La Liga,06/12/2026,10:00,Osasuna,Elche,Home,0.6719865079365086
-Turquia - Liga 1,06/12/2026,10:00,Besiktas,Samsunspor,Home,0.7497944444444443
-Dinamarca,06/12/2026,10:00,Midtjylland,Silkeborg,Home,0.6647182539682538
-Dinamarca,06/12/2026,10:00,Nordsjaelland,Lyngby,Home,0.7346436507936508
-Holanda,06/12/2026,10:30,Ajax,Utrecht,Home,0.8350023809523814
-Polonia,06/12/2026,10:45,Pogon Szczecin,Gornik Zabrze,Home,0.5749301587301585
-Grecia,06/12/2026,11:00,Asteras Tripolis,Kifisia,Home,0.6503182539682539
-França - Primeira divisão,06/12/2026,11:00,Troyes,Lyon,Away,0.6666666666666666
-Alemanha - Bundesliga 1,06/12/2026,11:30,Schalke 04,Dortmund,Away,0.7933333333333333
-Grecia,06/12/2026,12:30,Panathinaikos,Aris,Away,0.6866666666666666
-Holanda,06/12/2026,12:45,Den Haag,Excelsior,Away,0.6833333333333333
-Austria,06/12/2026,13:00,Sturm Graz,Austria Vienna,Home,0.6941285714285713
-Noruega,06/12/2026,13:00,Tromso,Start,Home,0.8053023809523812
-França - Primeira divisão,06/12/2026,13:15,Rennes,Brest,Home,0.8193603174603172
-Polonia,06/12/2026,13:30,Piast Gliwice,Jagiellonia,Home,0.7477904761904764
-Grecia,06/12/2026,14:30,PAOK,Volos NFC,Home,0.9219801587301586
-Romenia,06/12/2026,15:00,Petrolul,Univ. Craiova,Away,0.7566666666666667
-Itália - Serie A,06/12/2026,16:45,Milan,Parma,Home,0.7497246031746037
-EUA,06/12/2026,17:30,FC Dallas,St. Louis City,Home,0.8270357142857145
-Argentina,06/12/2026,19:00,River Plate,Independiente,Home,0.7269214285714285
-EUA,06/12/2026,20:30,Vancouver Whitecaps,San Jose Earthquakes,Home,0.7204063492063494
-Grecia,07/12/2026,14:00,Panetolikos,Atromitos,Away,0.5766666666666667
-Dinamarca,07/12/2026,15:00,Viborg,Sonderjyske,Home,0.7570777777777776
-Polonia,07/12/2026,15:00,Wisla Plock,Slask Wroclaw,Home,0.6682119047619041
-Itália - Serie A,07/12/2026,16:45,Fiorentina,Cagliari,Home,0.7764658730158724
-Escócia - Premiere League,07/12/2026,17:00,Hibernian,Rangers,Home,0.6818841269841274
+Romenia,11/12/2026,15:00,U. Cluj,CFR Cluj,Home,0.7173476190476188
+Austria,11/12/2026,15:30,A. Lustenau,Hartberg,Away,0.6733333333333333
+Bélgica,11/12/2026,16:45,Genk,Oud-Heverlee Leuven,Home,0.734907142857143
+Itália - Serie A,11/12/2026,16:45,Udinese,Frosinone,Home,0.6837547619047616
+Japao,12/12/2026,02:00,Cerezo Osaka,Machida,Away,0.6966666666666667
+Japao,12/12/2026,02:00,Shimizu S-Pulse,Vissel Kobe,Away,0.7133333333333334
+Japao,12/12/2026,04:00,Gamba Osaka,Verdy,Home,0.6790777777777779
+Espanha - La Liga,12/12/2026,10:00,Levante,Alaves,Home,0.7034388888888888
+Itália - Serie A,12/12/2026,11:00,Cagliari,Venezia,Home,0.7643492063492063
+Alemanha - Bundesliga 1,12/12/2026,11:30,Dortmund,Augsburg,Home,0.7614515873015868
+Alemanha - Bundesliga 1,12/12/2026,11:30,Stuttgart,Union Berlin,Home,0.6761746031746029
+Inglaterra - Premiere League,12/12/2026,12:00,Fulham,Brentford,Away,0.6333333333333333
+Inglaterra - Premiere League,12/12/2026,12:00,Liverpool,Leeds,Home,0.8855952380952382
+Escócia - Premiere League,12/12/2026,12:00,Kilmarnock,Dundee,Home,0.808992857142857
+Espanha - La Liga,12/12/2026,12:15,Villarreal,Vallecano,Home,0.7592476190476187
+Holanda,12/12/2026,12:30,Utrecht,For Sittard,Home,0.8297333333333332
+Portugal - Liga 1,12/12/2026,12:30,Estoril,Santa Clara,Home,0.6602579365079365
+Suíça,12/12/2026,14:00,St. Gallen,Vaduz,Home,0.8165650793650795
+Itália - Serie A,12/12/2026,14:00,Lecce,Sassuolo,Home,0.6361460317460316
+Suíça,12/12/2026,14:00,Zurich,Grasshoppers,Home,0.7595793650793654
+Inglaterra - Premiere League,12/12/2026,14:30,Man City,Chelsea,Home,0.6450968253968256
+Holanda,12/12/2026,14:45,Heerenveen,Go Ahead Eagles,Home,0.7593603174603175
+Romenia,12/12/2026,15:00,FCSB,Sepsi Sf. Gheorghe,Home,0.6991992063492065
+Austria,12/12/2026,15:30,SK Rapid,Ried,Home,0.8539888888888889
+Suíça,12/12/2026,16:30,Young Boys,Lausanne,Home,0.7907706349206348
+Itália - Serie A,12/12/2026,16:45,Como,Bologna,Home,0.7834984126984127
+França - Primeira divisão,12/12/2026,16:45,Angers,Strasbourg,Away,0.6366666666666667
+Holanda,12/12/2026,17:00,Zwolle,Excelsior,Away,0.66
+Portugal - Liga 1,12/12/2026,17:30,Gil Vicente,Sp Lisbon,Away,0.7666666666666667
+Argentina,12/12/2026,19:00,Rosario Central,River Plate,Home,0.6506404761904763
+EUA,12/12/2026,23:00,Vancouver Whitecaps,St. Louis City,Home,0.7981174603174606
+Japao,13/12/2026,02:00,Okayama,Kashiwa Reysol,Away,0.8
+Japao,13/12/2026,02:00,Sanfrecce Hiroshima,Kashima Antlers,Home,0.6726182539682537
+Turquia - Liga 1,13/12/2026,10:00,Goztep,Konyaspor,Home,0.6294960317460315
+Espanha - La Liga,13/12/2026,10:00,Ath Madrid,Valencia,Home,0.7739563492063494
+Turquia - Liga 1,13/12/2026,10:00,Rizespor,Buyuksehyr,Away,0.7233333333333334
+Austria,13/12/2026,10:30,Grazer AK,Sturm Graz,Away,0.6133333333333333
+Holanda,13/12/2026,10:30,Groningen,Feyenoord,Away,0.66
+Holanda,13/12/2026,10:30,Willem II,Den Haag,Home,0.6951301587301584
+Austria,13/12/2026,10:30,Salzburg,Wolfsberger AC,Home,0.7202880952380952
+Itália - Serie A,13/12/2026,11:00,Inter,Torino,Home,0.8474499999999998
+Inglaterra - Premiere League,13/12/2026,11:00,Arsenal,Bournemouth,Home,0.8061063492063489
+França - Primeira divisão,13/12/2026,11:00,Lorient,Lille,Away,0.58
+Bélgica,13/12/2026,12:00,Club Brugge,Westerlo,Home,0.840403174603175
+Suíça,13/12/2026,12:30,Lugano,Thun,Home,0.697553174603175
+Holanda,13/12/2026,12:45,AZ Alkmaar,Nijmegen,Home,0.8107126984126984
+Noruega,13/12/2026,13:00,Brann,Aalesund,Home,0.6900452380952381
+Turquia - Liga 1,13/12/2026,13:00,Fenerbahce,Trabzonspor,Home,0.7169031746031742
+Noruega,13/12/2026,13:00,Bodo/Glimt,Sarpsborg 08,Home,0.767260317460317
+Noruega,13/12/2026,13:00,Rosenborg,KFUM Oslo,Home,0.8073920634920636
+Noruega,13/12/2026,13:00,Viking,HamKam,Home,0.7842349206349206
+Noruega,13/12/2026,13:00,Start,Kristiansund,Home,0.579396031746032
+Noruega,13/12/2026,13:00,Lillestrom,Tromso,Home,0.6681158730158727
+França - Primeira divisão,13/12/2026,13:15,Rennes,Monaco,Home,0.6366142857142859
+Polonia,13/12/2026,13:30,GKS Katowice,Wisla,Home,0.7974571428571428
+Alemanha - Bundesliga 1,13/12/2026,13:30,Hoffenheim,Bayern Munich,Away,0.7233333333333334
+Grecia,13/12/2026,14:00,AEK,Volos NFC,Home,0.8750301587301587
+Grecia,13/12/2026,14:30,PAOK,Panathinaikos,Home,0.7037253968253973
+Espanha - La Liga,13/12/2026,14:30,Sociedad,Getafe,Home,0.7207619047619043
+Bélgica,13/12/2026,15:15,Gent,St Truiden,Home,0.7188357142857145
+Romenia,13/12/2026,15:30,FC Rapid Bucuresti,UTA Arad,Home,0.7957373015873012
+Holanda,13/12/2026,16:00,Ajax,Cambuur,Home,0.8161809523809527
+Inglaterra - Premiere League,13/12/2026,16:00,Crystal Palace,Man United,Home,0.6772119047619047
+Itália - Serie A,13/12/2026,16:45,Napoli,Milan,Home,0.7726134920634921
+França - Primeira divisão,13/12/2026,16:45,Lyon,Marseille,Home,0.7187746031746035
+Espanha - La Liga,13/12/2026,17:00,Real Madrid,Osasuna,Home,0.8660833333333331
+Portugal - Liga 1,13/12/2026,17:30,Porto,Estrela,Home,0.8368992063492062
+Grecia,14/12/2026,14:00,Kifisia,OFI Crete,Away,0.6766666666666666
+Romenia,14/12/2026,14:30,Otelul,Petrolul,Home,0.6408587301587305
+Polonia,14/12/2026,15:00,Piast Gliwice,Zaglebie,Home,0.8076253968253962
+Itália - Serie A,14/12/2026,16:45,Juventus,Monza,Home,0.8251587301587303
+Espanha - La Liga,14/12/2026,17:00,Espanol,Celta,Away,0.74
+Portugal - Liga 1,14/12/2026,17:15,Benfica,Sp Braga,Home,0.79436746031746
